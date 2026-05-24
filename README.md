@@ -1,18 +1,18 @@
-\# CADOC 3040 FIDC Status Automation
+# CADOC 3040 FIDC Status Automation
 
 
 
-!\[Python](https://img.shields.io/badge/Python-3.11-blue)
+![Python](https://img.shields.io/badge/Python-3.11-blue)
 
-!\[Selenium](https://img.shields.io/badge/Selenium-Web%20Automation-green)
+![Selenium](https://img.shields.io/badge/Selenium-Web%20Automation-green)
 
-!\[BACEN](https://img.shields.io/badge/BACEN-SCR%20Monitoring-red)
+![BACEN](https://img.shields.io/badge/BACEN-SCR%20Monitoring-red)
 
-!\[BeautifulSoup](https://img.shields.io/badge/BeautifulSoup-HTML%20Parsing-purple)
+![BeautifulSoup](https://img.shields.io/badge/BeautifulSoup-HTML%20Parsing-purple)
 
-!\[Excel](https://img.shields.io/badge/Excel-Batch%20Processing-success)
+![Excel](https://img.shields.io/badge/Excel-Batch%20Processing-success)
 
-!\[Status](https://img.shields.io/badge/Status-Active-success)
+![Status](https://img.shields.io/badge/Status-Active-success)
 
 
 
@@ -24,7 +24,7 @@ Python automation for large-scale FIDC status consultation in SCR/BACEN environm
 
 
 
-\# Overview
+# Overview
 
 
 
@@ -44,7 +44,7 @@ The solution was developed to support CADOC 3040 operational closing routines an
 
 
 
-\# Problem Solved
+# Problem Solved
 
 
 
@@ -64,61 +64,33 @@ This automation enabled large-scale consultation, reduced manual effort and impr
 
 
 
-\# Main Features
+# Main Features
 
 
 
-\- Batch FIDC consultation
+- Batch FIDC consultation
 
-\- Multi-period status monitoring
+- Multi-period status monitoring
 
-\- Selenium web automation
+- Selenium web automation
 
-\- Manual SCR/BACEN login support
+- Manual SCR/BACEN login support
 
-\- Dynamic HTML parsing
+- Dynamic HTML parsing
 
-\- BeautifulSoup integration
+- BeautifulSoup integration
 
-\- Automatic status extraction
+- Automatic status extraction
 
-\- Last remittance identification
+- Last remittance identification
 
-\- Excel report generation
+- Excel report generation
 
-\- Screenshot capture on failures
+- Screenshot capture on failures
 
-\- Support for large spreadsheets
+- Support for large spreadsheets
 
-\- Operational monitoring support
-
-
-
-\---
-
-
-
-\# Technical Stack
-
-
-
-\- Python
-
-\- Selenium
-
-\- BeautifulSoup
-
-\- pandas
-
-\- openpyxl
-
-\- xlsxwriter
-
-\- Web automation
-
-\- HTML parsing
-
-\- Regulatory operations monitoring
+- Operational monitoring support
 
 
 
@@ -126,7 +98,34 @@ This automation enabled large-scale consultation, reduced manual effort and impr
 
 
 
-\# Project Structure
+# Technical Stack
+
+
+
+- Python
+
+- Selenium
+
+- BeautifulSoup
+
+- pandas
+
+- openpyxl
+
+- xlsxwriter
+
+- Web automation
+
+- HTML parsing
+
+- Regulatory operations monitoring
+
+
+
+\---
+
+
+# Project Structure
 
 
 
@@ -172,7 +171,7 @@ cadoc-3040-fidc-status-automation/
 
 
 
-\# Operational Impact
+# Operational Impact
 
 
 
@@ -188,7 +187,7 @@ The solution improved monitoring efficiency for CADOC 3040 operational routines 
 
 
 
-\# Security \& Privacy
+# Security & Privacy
 
 
 
@@ -204,23 +203,23 @@ All examples must be anonymized before publication.
 
 
 
-\# Future Improvements
+# Future Improvements
 
 
 
-\- Add headless browser execution
+- Add headless browser execution
 
-\- Add structured logging
+- Add structured logging
 
-\- Add retry logic
+- Add retry logic
 
-\- Add configurable reporting periods
+- Add configurable reporting periods
 
-\- Add dashboard generation
+- Add dashboard generation
 
-\- Add automatic status comparison
+- Add automatic status comparison
 
-\- Add parallelized consultation
+- Add parallelized consultation
 
-\- Add execution metrics
+- Add execution metrics
 
