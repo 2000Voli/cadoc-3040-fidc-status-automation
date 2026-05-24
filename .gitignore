@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.env
+outputs/
+screenshots/
+*.xlsx
+*.xls
+*.csv
+*.png
+*.jpg
+*.log
+chromedriver.exe
